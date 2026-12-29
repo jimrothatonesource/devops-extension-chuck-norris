@@ -63,7 +63,7 @@ stages:
     - task: TfxInstaller@4
       displayName: 'Install tfx-cli'
       inputs:
-        version: 'v0.17.x'
+        version: 'v0.24.x'
 
     - task: PackageAzureDevOpsExtension@4
       displayName: 'Package Extension'
@@ -98,7 +98,7 @@ stages:
           - task: TfxInstaller@4
             displayName: 'Install tfx-cli'
             inputs:
-              version: 'v0.17.x'
+              version: 'v0.24.x'
 
           - task: PublishAzureDevOpsExtension@4
             displayName: 'Publish Extension'

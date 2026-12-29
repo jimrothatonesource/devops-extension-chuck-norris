@@ -10,15 +10,14 @@
   },
   "author": "OneSource Virtual",
   "devDependencies": {
-    "@types/jquery": "^3.5.31",
-    "ncp": "^2.0.0",
+    "@types/jquery": "^3.5.33",
     "rimraf": "^6.0.1",
-    "tfx-cli": "^0.17.0",
-    "typescript": "^5.7.2"
+    "tfx-cli": "^0.24.2",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
-    "azure-devops-extension-api": "^4.251.0",
-    "azure-devops-extension-sdk": "^4.0.2",
+    "azure-devops-extension-api": "^4.262.0",
+    "azure-devops-extension-sdk": "^4.2.0",
     "jquery": "^3.7.1"
   }
 }
